@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 55px 140px;
+    align-items: center;
+}
+
+.nav_links {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.btn {
+    cursor: pointer;
+    background-color: #FF7A50;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.head_section {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 140px;
+}
+
+h1 {
+    font-size: 60px;
+    font-weight: 600;
+    margin-bottom: 50px;
+    margin-top: 100px;
+}
+
+a:hover {
+    color: #FF7A50;
+}
+
+.head_section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 140px;
+    gap: 40px;
+}
+
+.content_box h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    color: #2D2D2D;
+    margin-bottom: 25px;
+}
+
+.content_box p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.btn_see_more {
+    background-color: #FF7A50;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 18px;
+    border-radius: 30px; 
+    cursor: pointer;
+    box-shadow: 0px 10px 20px rgba(255, 122, 80, 0.3);
+    transition: 0.3s;
+}
+
+.btn_see_more:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 15px 25px rgba(255, 122, 80, 0.4);
+}
+
+.restaurant_section {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.section_title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #363853;
+}
+.cards_container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 140px;
+    flex-wrap: wrap; 
+}
+
+.card {
+    background: #FFFFFF;
+    border-radius: 30px;
+    width: 350px;
+    overflow: hidden;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px); 
+}
+
+.card_img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; 
+    border-radius: 30px 30px 0 0;
+}
+
+.card_content {
+    padding: 25px;
+}
+
+.card_content h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #2D2D2D;
+}
+
+.card_info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #888;
+    font-size: 14px;
+}
+
+.card_info span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.arrow_btn {
+    background-color: #FF7A50;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 35px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.arrow_btn:hover {
+    background-color: #e66a45;
+}
+
+.mobile_app {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 140px;
+    background-color: #fff;
+}
+
+.app_content h2 {
+    font-size: 48px;
+    margin-bottom: 25px;
+    line-height: 1.2;
+}
+
+.app_content p {
+    font-size: 18px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.app_image img {
+    max-width: 100%;
+}
+
+.subscribe_container {
+    padding: 80px 140px;
+    display: flex;
+    justify-content: center;
+}
+
+.subscribe_card {
+    background-color: #FF7A50;
+    width: 100%;
+    padding: 60px;
+    border-radius: 40px;
+    text-align: center;
+    color: white;
+}
+
+.subscribe_card h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.input_group {
+    background-color: white;
+    padding: 10px;
+    border-radius: 50px;
+    display: flex;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.input_group input {
+    flex: 1;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 50px;
+    outline: none;
+    font-size: 16px;
+}
+
+.btn_subscribe {
+    background-color: #FF7A50;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn_subscribe:hover {
+    background-color: #e66a45;
+}
+.orange-text{
+color: #FF7A50;
+
+
+}
+.h2{
+color: #363853;
+
+}
+.h1{
+color: #363853;
+
+}
+.ara{
+
+font-family: Rubik;
+font-weight: 400;
+font-size: 20px;
+leading-trim: NONE;
+line-height: 30px;
+letter-spacing: 0%;
+text-transform: capitalize;
+color: #363853;
+width: 513px;
+height: 66px;
+top: 497px;
+left: 96px;
+
+}
